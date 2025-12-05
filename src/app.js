@@ -1,11 +1,11 @@
-import "bootstrap";
-import "./style.css";
+const pronouns = ["the", "our"];
+const adjectives = ["great", "big"];
+const nouns = ["jogger", "racoon"];
 
-
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
-
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
-};
+for (let p of pronouns) {
+  for (let a of adjectives) {
+    for (let n of nouns) {
+      console.log(`${p}${a}${n}.com`);
+    }
+  }
+}
